@@ -53,6 +53,12 @@ function loadComponent(containerId, filePath) {
 
 // 加载模块内容
 function loadModule(moduleId) {
+    // 如果是 learning-resources 模块，使用 ModuleLoader 的特殊加载方法
+    if (moduleId === 'learning-resources' && window.moduleLoader) {
+        window.moduleLoader.loadResourcesPage();
+        return;
+    }
+    
     const moduleFile = `modules/${moduleId}.html`;
     fetch(moduleFile)
         .then(response => response.text())
@@ -66,9 +72,11 @@ function loadModule(moduleId) {
             // 控制轮播图显示/隐藏：只在 core 模块显示
             toggleCarousel(moduleId);
             
-            // 触发模块加载完成事件
-            const event = new CustomEvent('moduleLoaded', { detail: { moduleId: moduleId } });
-            document.dispatchEvent(event);
+            // 延迟触发模块加载完成事件，确保 DOM 完全渲染
+            setTimeout(() => {
+                const event = new CustomEvent('moduleLoaded', { detail: { moduleId: moduleId } });
+                document.dispatchEvent(event);
+            }, 100);
         })
         .catch(error => {
             console.error(`加载模块失败: ${moduleId}`, error);

@@ -127,3 +127,13 @@ body {
 .module-link:hover i {
     transform: translateX(5px);
 }
+
+/*学习资料的按钮*/
+.view-resources-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    text-align: left;
+    width: 100%;
+}

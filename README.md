@@ -10,6 +10,7 @@
 │   ├── core.html             # 核心基础模块
 │   ├── competition.html      # 竞赛服务模块
 │   ├── learning.html         # 学习赋能模块
+│   ├── learning-resources.html # 学习资源模块
 │   ├── interaction.html      # 互动交流模块
 │   └── support.html          # 辅助支持模块
 │
@@ -21,6 +22,7 @@
 │
 ├── css/                       # 样式文件
 │   ├── main.css              # 主样式
+│   ├── learning-resources.css # 学习资源样式
 │   ├── components.css        # 组件样式
 │   ├── modules.css           # 模块样式
 │   └── responsive.css        # 响应式样式
@@ -29,6 +31,8 @@
 │   ├── main.js               # 主要功能
 │   ├── carousel.js           # 轮播图功能
 │   ├── navigation.js         # 导航功能
+│   ├── module-loader.js      # 分模块加载器
+│   ├── learning-resources.js # 学习资源页面相关
 │   └── countdown.js          # 倒计时功能
 │
 ├── assets/                    # 静态资源

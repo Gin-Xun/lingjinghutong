@@ -10,7 +10,8 @@
 #learning-module,
 #competition-module,
 #interaction-module,
-#support-module {
+#support-module,
+#core-module {
     width: 100%;
     display: block;
 }
@@ -19,7 +20,8 @@
 #learning-module .section-card,
 #competition-module .section-card,
 #interaction-module .section-card,
-#support-module .section-card {
+#support-module .section-card,
+#core-module .section-card {
     width: 100%;
 }
 
@@ -67,7 +69,8 @@
     #learning-module,
     #competition-module,
     #interaction-module,
-    #support-module {
+    #support-module,
+    #core-module {
         width: 100%;
     }
 }
