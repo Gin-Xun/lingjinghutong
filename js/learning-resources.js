@@ -233,17 +233,23 @@ ModuleLoader.prototype.bindResourceFilters = function () {
     });
 }
 
-// 绑定返回按钮
+// 绑定返回按钮（使用事件委托，支持动态加载）
 ModuleLoader.prototype.bindBackButton = function () {
-    const backBtn = document.querySelector('.back-to-learning-btn');
-    if (backBtn) {
-        backBtn.addEventListener('click', () => {
+    // 使用事件委托，在文档级别监听点击事件
+    // 这样即使按钮还没渲染，也能正常工作
+    document.addEventListener('click', (e) => {
+        const backBtn = e.target.closest('.back-to-learning-btn');
+        if (backBtn) {
+            e.preventDefault();
+            e.stopPropagation();
+            console.log('点击了返回学习赋能按钮');
+            
             const event = new CustomEvent('moduleSwitch', {
                 detail: { moduleId: 'learning' }
             });
             document.dispatchEvent(event);
-        });
-    }
+        }
+    }, { once: false });
 }
 
 // 播放视频

@@ -1,4 +1,36 @@
 
+/* 返回按钮样式 */
+.back-to-learning-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background-color: var(--primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(44, 111, 187, 0.2);
+}
+
+.back-to-learning-btn:hover {
+    background-color: #2a6fa8;
+    color: white;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(44, 111, 187, 0.3);
+}
+
+.back-to-learning-btn i {
+    transition: transform 0.3s ease;
+}
+
+.back-to-learning-btn:hover i {
+    transform: translateX(-3px);
+}
+
 /* 资源页面样式 */
 #learning-resources-module .page-title {
 font-size: 1.8rem;

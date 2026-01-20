@@ -128,12 +128,7 @@ body {
     transform: translateX(5px);
 }
 
-/*学习资料的按钮*/
+/*学习资料的按钮 - 现在与 module-link 样式一致 */
 .view-resources-btn {
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 0;
-    text-align: left;
-    width: 100%;
+    /* 继承 module-link 的所有样式，无需额外设置 */
 }
